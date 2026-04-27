@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="id">
 <head>
 <meta charset="UTF-8">
@@ -819,4 +819,3 @@ document.querySelector('.promo-opt[data-promo="none"]').classList.add('selected'
 document.getElementById('promoOpt10').style.opacity = '0.45';
 </script>
 </body>
-</html>
