@@ -1,9 +1,9 @@
-
+<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>
+<title>SUMORA — Dimsum Flora</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -805,7 +805,7 @@ ${promoLine}*Total Bayar:* ${formatRupiah(total)}
 
 Mohon konfirmasi ketersediaan dan pengirimannya ya. Terima kasih! 🙏`;
 
-  const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+  const waUrl = `https://wa.me/${6282182167104}?text=${encodeURIComponent(msg)}`;
   window.open(waUrl, '_blank');
 }
 
